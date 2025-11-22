@@ -1,0 +1,4 @@
+pathlib
+json
+
+# No external dependencies required for this simple project

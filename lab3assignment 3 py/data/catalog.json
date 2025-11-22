@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Introduction to Python",
+    "author": "John Doe",
+    "isbn": "ISBN001",
+    "status": "available"
+  },
+  {
+    "title": "Data Structures",
+    "author": "Jane Smith",
+    "isbn": "ISBN002",
+    "status": "available"
+  },
+  {
+    "title": "Algorithms Unlocked",
+    "author": "T. Cormen",
+    "isbn": "ISBN003",
+    "status": "issued"
+  }
+]
